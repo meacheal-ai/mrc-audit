@@ -1,0 +1,32 @@
+{
+  "name": "mrc-audit",
+  "version": "0.1.0",
+  "description": "Stateless audit tool for MCP servers, OpenAPI endpoints, and A2A agents. Runs Spectral-style metadata checks, security posture, and CORS probes — 30 seconds, no signup.",
+  "keywords": [
+    "mcp",
+    "audit",
+    "openapi",
+    "a2a",
+    "agent-card",
+    "security",
+    "monitoring",
+    "cli"
+  ],
+  "type": "module",
+  "bin": {
+    "mrc-audit": "bin/mrc-audit.mjs"
+  },
+  "files": [
+    "bin/"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "author": "MEACHEAL Research Center <api@meacheal.ai>",
+  "homepage": "https://api.meacheal.ai/audit",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meacheal-ai/mrc-audit.git"
+  }
+}
